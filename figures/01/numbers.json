@@ -1,15 +1,15 @@
 {
- "ejemplo": {
+ "example": {
   "gid": 184439,
   "frame": 110700,
-  "espejo": false,
-  "balon": [
+  "mirror": false,
+  "ball": [
    -1.2847820291994752,
    42.010129593175854
   ],
-  "ataque": "Real Madrid",
-  "defensa": "Lenovo Tenerife",
-  "jugadores": [
+  "offence": "Real Madrid",
+  "defence": "Lenovo Tenerife",
+  "players": [
    {
     "xy": [
      9.233770095144356,
@@ -17,8 +17,8 @@
     ],
     "det": 1,
     "err": 1.3160204949967191,
-    "dorsal": "8",
-    "ataque": true
+    "jersey": "8",
+    "offence": true
    },
    {
     "xy": [
@@ -27,8 +27,8 @@
     ],
     "det": 0,
     "err": 2.864327017716535,
-    "dorsal": "16",
-    "ataque": true
+    "jersey": "16",
+    "offence": true
    },
    {
     "xy": [
@@ -37,8 +37,8 @@
     ],
     "det": 1,
     "err": 1.895133591699475,
-    "dorsal": "9",
-    "ataque": true
+    "jersey": "9",
+    "offence": true
    },
    {
     "xy": [
@@ -47,8 +47,8 @@
     ],
     "det": 1,
     "err": 1.3937161663385826,
-    "dorsal": "7",
-    "ataque": true
+    "jersey": "7",
+    "offence": true
    },
    {
     "xy": [
@@ -57,8 +57,8 @@
     ],
     "det": 1,
     "err": 1.5050532623851707,
-    "dorsal": "12",
-    "ataque": true
+    "jersey": "12",
+    "offence": true
    },
    {
     "xy": [
@@ -67,8 +67,8 @@
     ],
     "det": 0,
     "err": 1.5811469611220472,
-    "dorsal": "31",
-    "ataque": false
+    "jersey": "31",
+    "offence": false
    },
    {
     "xy": [
@@ -77,8 +77,8 @@
     ],
     "det": 1,
     "err": 0.7901729874097769,
-    "dorsal": "9",
-    "ataque": false
+    "jersey": "9",
+    "offence": false
    },
    {
     "xy": [
@@ -87,8 +87,8 @@
     ],
     "det": 1,
     "err": 0.9916210424868767,
-    "dorsal": "19",
-    "ataque": false
+    "jersey": "19",
+    "offence": false
    },
    {
     "xy": [
@@ -97,8 +97,8 @@
     ],
     "det": 1,
     "err": 1.7829955093503937,
-    "dorsal": "21",
-    "ataque": false
+    "jersey": "21",
+    "offence": false
    },
    {
     "xy": [
@@ -107,61 +107,61 @@
     ],
     "det": 0,
     "err": 4.520766691272966,
-    "dorsal": "88",
-    "ataque": false
+    "jersey": "88",
+    "offence": false
    }
   ]
  },
  "tracking": {
-  "partidos": 10,
+  "games": 10,
   "frames": 1472932,
-  "posiciones": 8297040,
-  "pct_detectadas": 80.26789071765353,
-  "pct_tiempo_muerto": 43.28317884171535,
-  "err_detectada": 0.8826375872592201,
-  "err_estimada": 4.75493321498461,
-  "n_err_negativo": 114561,
-  "frames_con_balon": 829704,
-  "balon_detectado": 0
+  "positions": 8297040,
+  "pct_detected": 80.26789071765353,
+  "pct_dead_time": 43.28317884171535,
+  "err_detected": 0.8826375872592201,
+  "err_estimated": 4.75493321498461,
+  "n_negative_err": 114561,
+  "frames_with_ball": 829704,
+  "ball_detected": 0
  },
- "deteccion_por_distancia": [
+ "detection_by_distance": [
   {
-   "tramo": "0–10",
+   "band": "0–10",
    "pct": 89.14654342825634,
    "n": 2092854
   },
   {
-   "tramo": "10–20",
+   "band": "10–20",
    "pct": 83.94057793617897,
    "n": 2220522
   },
   {
-   "tramo": "20–30",
+   "band": "20–30",
    "pct": 83.5949586195705,
    "n": 2033570
   },
   {
-   "tramo": "30–40",
+   "band": "30–40",
    "pct": 74.18482362796406,
    "n": 1205690
   },
   {
-   "tramo": "40–50",
+   "band": "40–50",
    "pct": 53.953861669694824,
    "n": 519568
   },
   {
-   "tramo": "50–60",
+   "band": "50–60",
    "pct": 26.905382080652753,
    "n": 159325
   },
   {
-   "tramo": "más de 60",
+   "band": "over 60",
    "pct": 19.28895266299287,
    "n": 65509
   }
  ],
- "eventos": {
+ "events": {
   "chances": 2055,
   "possessions": 1564,
   "shots": 1459,
@@ -185,8 +185,8 @@
  },
  "picks": {
   "total": 1520,
-  "directos": 823,
-  "cobertura": {
+  "direct": 823,
+  "coverage": {
    "over": 1004,
    "under": 280,
    "switch": 218,
@@ -7796,18 +7796,18 @@
    ]
   ]
  },
- "agregados": {
+ "aggregates": {
   "shots": {
-   "filas": 326,
-   "columnas": 308
+   "rows": 326,
+   "columns": 308
   },
   "drives": {
-   "filas": 301,
-   "columnas": 71
+   "rows": 301,
+   "columns": 71
   },
   "picks": {
-   "filas": 319,
-   "columnas": 684
+   "rows": 319,
+   "columns": 684
   }
  }
 }

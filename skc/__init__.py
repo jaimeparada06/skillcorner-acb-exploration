@@ -1,1 +1,1 @@
-"""Utilidades para explorar SkillCorner Open Data (baloncesto, Liga ACB)."""
+"""Helpers for exploring SkillCorner Open Data (basketball, Liga ACB)."""
