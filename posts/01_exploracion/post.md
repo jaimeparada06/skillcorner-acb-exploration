@@ -4,7 +4,6 @@
 
 **Antes de publicar:**
 - Cambiar `[@Miguel]` y `[@SkillCorner]` por las menciones reales.
-- Poner la URL del repositorio en `[enlace al repo]` y en `REPO` dentro de `carrusel.py`, y regenerar el PDF.
 - Hacer público el repositorio en GitHub y crear el tag `post-01`.
 
 ---
@@ -25,7 +24,7 @@ He dedicado unos días a explorarlo. Lo que más me ha gustado:
 
 Las etiquetas las genera un modelo, no un anotador humano, así que conviene tomarlas como referencia y no como verdad absoluta.
 
-He dejado en abierto una libreta con la descarga, la extracción y esta primera exploración, por si a alguien le sirve como punto de partida: [enlace al repo]
+He dejado en abierto una libreta con la descarga, la extracción y esta primera exploración, por si a alguien le sirve como punto de partida: github.com/jaimeparada06/skillcorner-acb-exploration
 
 En próximas publicaciones: un pick and roll reconstruido frame a frame, la calidad del tracking de televisión y cómo se comportan mis modelos fuera de la NBA.
 

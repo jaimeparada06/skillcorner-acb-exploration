@@ -27,7 +27,7 @@ T, EV = D['tracking'], D['eventos']
 IMG = AQUI / 'imagenes'; IMG.mkdir(exist_ok=True)
 
 AUTOR = 'Jaime Parada'
-REPO = 'github.com/USUARIO/REPO'   # <- cambiar por la URL del repositorio antes de generar la versión final
+REPO = 'github.com/jaimeparada06/skillcorner-acb-exploration'
 TOTAL = 6
 
 plt.rcParams.update({'font.family': 'Inter', 'font.size': 14, 'text.color': INK})

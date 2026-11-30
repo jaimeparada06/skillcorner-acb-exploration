@@ -24,7 +24,7 @@ Hasta ahora, casi toda la investigación con tracking de baloncesto se apoyaba e
 Hace falta Python 3.10 o superior y [Git LFS](https://git-lfs.com/).
 
 ```bash
-git clone <este repositorio> && cd <carpeta>
+git clone https://github.com/jaimeparada06/skillcorner-acb-exploration.git && cd skillcorner-acb-exploration
 git lfs install
 git clone https://github.com/SkillCorner/opendata-basketball.git
 cd opendata-basketball && git lfs pull && cd ..
