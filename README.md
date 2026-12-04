@@ -2,7 +2,7 @@
 
 Analysis of [SkillCorner's basketball Open Data](https://github.com/SkillCorner/opendata-basketball): tracking for 10 games of the Spanish Liga ACB 2025-26, extracted from TV broadcast video, the actions detected by SkillCorner's model (pick and rolls, off-ball screens, drives, shots…) and aggregates for 293 games of the season.
 
-Until now, almost all research on basketball tracking has relied on a single public source, SportVU (NBA 2015-16). This repository grows step by step, one notebook per step, and is part of my PhD at the University of Castilla-La Mancha on automatic play recognition.
+Open basketball tracking data is scarce, which makes this release a valuable contribution to research. This repository grows step by step, one notebook per step, and is part of my PhD at the University of Castilla-La Mancha on automatic play recognition.
 
 ## Steps
 

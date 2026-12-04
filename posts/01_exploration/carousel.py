@@ -74,9 +74,9 @@ def save(fig, name):
 # ---------- 1. cover ----------
 def fig_cover():
     fig = canvas(1)
-    title(fig, 'Open basketball\ntracking data, finally\nbeyond the NBA',
-          'SkillCorner has released player and ball tracking for 10 games of the\nSpanish Liga ACB 2025-26, extracted from '
-          'the TV broadcast, under an\nMIT licence. Here is what a first exploration shows.', gap=0.185)
+    title(fig, 'SkillCorner opens up\nbasketball tracking\ndata from the Liga ACB',
+          'Player and ball tracking for 10 games of the Spanish Liga ACB 2025-26,\nextracted from the TV broadcast, '
+          'under an MIT licence. Here is what\na first exploration shows.', gap=0.185)
     n_actions = sum(EV[k] for k in ('picks', 'off_ball_screens', 'drives', 'handoffs', 'isolations', 'posts', 'closeouts'))
     tiles = [(str(T['games']), 'full games of tracking\nat 25 fps'),
              (fmt(T['positions'] / 1e6, 1) + 'M', 'player positions, each\nwith its own reliability'),
@@ -246,8 +246,8 @@ def fig_why():
     fig = canvas(6)
     title(fig, 'Why it matters\nfor research', 'What a repository like this adds to the state of the art.')
     points = [
-        ('A second public source', 'Most research on basketball tracking has been done with the\n2015-16 NBA SportVU '
-         'data. Now we can test whether what we\nlearned there holds outside the NBA.'),
+        ('Open data from European basketball', 'Public basketball tracking data is scarce. This dataset comes\n'
+         'from the Liga ACB and is open for anyone to use.'),
         ('Frame-level labels', f'{fmt(EV["picks"])} pick and rolls, {fmt(EV["off_ball_screens"])} off-ball screens, '
          f'{fmt(EV["drives"])} drives…\nwith roles and coverages. The foundation for training and\nevaluating play-recognition models.'),
         ('Explicit uncertainty', 'Every position says whether it was seen or estimated, and with\nwhat error, so data can be '
