@@ -1,0 +1,10 @@
+# datos y entorno
+opendata-basketball/
+.venv/
+out/
+
+# material local que aún no se publica
+_local/
+
+__pycache__/
+.ipynb_checkpoints/
