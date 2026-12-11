@@ -46,7 +46,7 @@ posts/NN_*/    text and carousel for each post
 
 ## How this was built
 
-I used Claude as a coding partner. It handled the boilerplate (download, parsing, plots) far faster than I would have, which let me spend my time on what matters for my PhD: deciding what to look at, checking that the numbers made sense, and spotting caveats like the camera bias or the model-generated labels.
+I built this with Claude, which wrote most of the code and helped me check the numbers. The questions, and deciding what matters for my research, are mine. I plan to keep adding small projects to test what this data can do.
 
 ## Data and license
 
