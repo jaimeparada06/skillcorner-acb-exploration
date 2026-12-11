@@ -10,14 +10,13 @@ Open basketball tracking data is scarce, which makes this release a valuable con
 |---|---|---|---|
 | 01 | [Extraction and exploration](notebooks/01_extraction_and_exploration.ipynb) | Download, reading the three layers, tracking reliability, shots and pick and rolls | [post 01](posts/01_exploration/post.md) |
 
-## First results
+## What's next
 
-![The camera follows the ball](figures/01/f2_detection_vs_ball_distance.png)
+The idea is to keep working on this data with Claude, through small projects such as:
 
-- **8.3 million player positions**, each with its reliability. The camera sees 80% of them (mean error 0.9 ft); the rest are estimated (4.8 ft).
-- **The camera follows the ball.** Within 10 ft of the ball, 89% of players are detected; more than 50 ft away, only one in four.
-- **4,586 actions labeled at frame level**, including 1,520 pick and rolls with their defensive coverage.
-- **Two things to check in the tracking:** `ball.isDetected` is 0 in every frame, and `predError` is negative for 1.4% of positions.
+- **Player and team behavior:** how players and teams move and play.
+- **Which plays matter most:** why some plays are more significant than others.
+- **Language models:** an experiment with an LLM of my own.
 
 ## How to reproduce
 
@@ -43,10 +42,6 @@ skc/           shared code (plot style and FIBA court drawing)
 figures/NN/    figures and numbers produced by each notebook
 posts/NN_*/    text and carousel for each post
 ```
-
-## How this was built
-
-I built this with Claude, which wrote most of the code and helped me check the numbers. The questions, and deciding what matters for my research, are mine. I plan to keep adding small projects to test what this data can do.
 
 ## Data and license
 

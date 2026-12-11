@@ -13,7 +13,7 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from matplotlib.patches import Circle, FancyBboxPatch
+from matplotlib.patches import Circle, Ellipse, FancyBboxPatch
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
@@ -59,9 +59,10 @@ def panel(fig, x, y, w, h, color=PANEL):
                                   fc=color, ec='none', transform=fig.transFigure, zorder=-5))
 
 
-def dot(fig, x, y, col, r=0.0075, hollow=False):
-    fig.add_artist(Circle((x, y), r, fc='none' if hollow else col, ec=col if hollow else 'none', lw=2,
-                          transform=fig.transFigure))
+def dot(fig, x, y, col, r=0.0082, hollow=False):
+    # r is a fraction of the figure width; the height is scaled so that it looks round on the 4:5 canvas
+    fig.add_artist(Ellipse((x, y), 2 * r, 2 * r * W_IN / H_IN, fc='none' if hollow else col,
+                           ec=col if hollow else 'none', lw=2, transform=fig.transFigure))
 
 
 def save(fig, name):
@@ -102,7 +103,7 @@ def fig_contents():
     def card(y, h, num, card_title, figure, unit, text=None):
         top = y + h
         panel(fig, 0.065, y, 0.87, h)
-        fig.add_artist(Circle((0.103, top - 0.036), 0.016, fc=BLUE, ec='none', transform=fig.transFigure))
+        dot(fig, 0.103, top - 0.036, BLUE, r=0.0175)
         fig.text(0.103, top - 0.036, num, fontsize=14, color='white', weight=700, ha='center', va='center')
         fig.text(0.135, top - 0.036, card_title, fontsize=19, weight=700, va='center')
         fig.text(0.09, top - 0.105, figure, fontsize=42, weight=700, va='center')
@@ -166,7 +167,7 @@ def fig_uncertainty():
     for i, (c, t) in enumerate([(BLUE, f'Offense · {E["offense"]}'), (ORANGE, f'Defense · {E["defense"]}')]):
         dot(fig, lx + 0.008 + i * 0.36, ly, c)
         fig.text(lx + 0.024 + i * 0.36, ly, t, fontsize=13, va='center', color=INK)
-    dot(fig, lx + 0.008, ly - 0.03, INK2, r=0.0072, hollow=True)
+    dot(fig, lx + 0.008, ly - 0.03, INK2, r=0.0078, hollow=True)
     fig.text(lx + 0.024, ly - 0.03, 'Hollow = estimated position  ·  halo = error margin (90%), to scale',
              fontsize=13, va='center', color=INK2)
     fig.add_artist(plt.Line2D([0.065, 0.935], [0.168, 0.168], color=GRID, lw=1, transform=fig.transFigure))
@@ -187,7 +188,7 @@ def fig_uncertainty():
 def fig_camera():
     fig = canvas(4)
     title(fig, 'The camera follows the ball',
-          'The further a player is from the ball, the more likely they are to be off\nscreen, with an estimated position. '
+          'The farther a player is from the ball, the more likely they are to be off\nscreen, with an estimated position. '
           "That's expected from a broadcast, and\nworth keeping in mind when training models.")
     bands = D['detection_by_distance']
     ax = fig.add_axes([0.11, 0.25, 0.825, 0.45])
@@ -234,7 +235,7 @@ def fig_picks():
         dot(fig, xl + 0.008, ly, col)
         fig.text(xl + 0.024, ly + 0.002, t, fontsize=13, va='center', color=INK)
         fig.text(xl + 0.024, ly - 0.024, f'{fmt(cnt)}  ·  {fmt(100 * cnt / n)}%', fontsize=12.5, va='center', color=INK2, weight=600)
-    fig.text(0.065, 0.077, 'Offensive hoop at the top. All plays oriented towards the same hoop.', fontsize=12, color=MUTED, va='center')
+    fig.text(0.065, 0.077, 'Offensive hoop at the top. All plays oriented toward the same hoop.', fontsize=12, color=MUTED, va='center')
     footer(fig)
     return save(fig, '05_pick_and_roll_map.png')
 
@@ -255,7 +256,7 @@ def fig_why():
     ]
     y = 0.745
     for i, (t, d) in enumerate(points):
-        fig.add_artist(Circle((0.083, y), 0.016, fc=BLUE, ec='none', transform=fig.transFigure))
+        dot(fig, 0.083, y, BLUE, r=0.0175)
         fig.text(0.083, y, str(i + 1), fontsize=14, color='white', weight=700, ha='center', va='center')
         fig.text(0.115, y, t, fontsize=19, weight=700, va='center')
         fig.text(0.115, y - 0.028, d, fontsize=14, color=INK2, va='top', linespacing=1.5)
