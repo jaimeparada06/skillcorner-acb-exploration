@@ -5,7 +5,7 @@ Usage (from the repository root, after running notebooks/01_extraction_and_explo
 
 Output in posts/01_exploration/:
     images/01..06_*.png   (2160x2700, LinkedIn 4:5 format at 2x)
-    carousel.pdf          (all six as a LinkedIn document)
+    SkillCorner_Data_Carousel.pdf  (all six as a LinkedIn document)
 """
 import json, sys
 from pathlib import Path
@@ -271,6 +271,6 @@ def fig_why():
 if __name__ == '__main__':
     pngs = [fig_cover(), fig_contents(), fig_uncertainty(), fig_camera(), fig_picks(), fig_why()]
     ims = [Image.open(p).convert('RGB') for p in pngs]
-    pdf = HERE / 'carousel.pdf'
+    pdf = HERE / 'SkillCorner_Data_Carousel.pdf'
     ims[0].save(pdf, save_all=True, append_images=ims[1:], resolution=DPI)
     print('->', pdf.relative_to(ROOT).as_posix())

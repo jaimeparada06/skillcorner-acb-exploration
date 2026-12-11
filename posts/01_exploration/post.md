@@ -1,6 +1,6 @@
 # Post 01 · Exploring SkillCorner's Open Data (Liga ACB)
 
-**Format:** LinkedIn document post. Upload `carousel.pdf` with the title "Open tracking data from the Liga ACB: a first exploration".
+**Format:** LinkedIn document post. Upload `SkillCorner_Data_Carousel.pdf` with the title "Open tracking data from the Liga ACB: a first exploration".
 
 **Before publishing:** replace `[@Miguel]` and `[@SkillCorner]` with the real mentions.
 
