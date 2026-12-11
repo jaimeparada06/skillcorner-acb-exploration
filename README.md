@@ -6,9 +6,9 @@ Open basketball tracking data is scarce, which makes this release a valuable con
 
 ## Steps
 
-| # | Notebook | Contents | Post |
+| # | Notebook | Contents | Carousel |
 |---|---|---|---|
-| 01 | [Extraction and exploration](notebooks/01_extraction_and_exploration.ipynb) | Download, reading the three layers, tracking reliability, shots and pick and rolls | [post 01](posts/01_exploration/post.md) |
+| 01 | [Extraction and exploration](notebooks/01_extraction_and_exploration.ipynb) | Download, reading the three layers, tracking reliability, shots and pick and rolls | [PDF](posts/01_exploration/SkillCorner_Data_Carousel.pdf) |
 
 ## What's next
 
@@ -40,7 +40,7 @@ The notebook reads all 10 games (about 350 MB) in a couple of minutes, saves the
 notebooks/     one notebook per step
 skc/           shared code (plot style, FIBA court drawing and slide theme)
 figures/NN/    figures and numbers produced by each notebook
-posts/NN_*/    text and carousel for each post
+posts/NN_*/    carousel for each post
 ```
 
 ## Data and license
