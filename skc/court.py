@@ -42,11 +42,11 @@ def style():
         pass
 
 
-def _court_end(ax, s, color, lw, tr):
+def _court_end(ax, s, color, lw, tr, hoop=INK2):
     """Lines of one end of the court; s = -1 (hoop at negative x) or +1."""
     L = HALF_LENGTH
-    ax.add_patch(Circle((s * HOOP_X, 0), 0.75, fill=False, ec=INK2, lw=lw * 1.1, transform=tr))
-    ax.plot([s * (L - 4)] * 2, [-3, 3], color=INK2, lw=lw * 1.4, transform=tr)
+    ax.add_patch(Circle((s * HOOP_X, 0), 0.75, fill=False, ec=hoop, lw=lw * 1.1, transform=tr))
+    ax.plot([s * (L - 4)] * 2, [-3, 3], color=hoop, lw=lw * 1.4, transform=tr)
     x0 = s * L if s < 0 else L - LANE_LENGTH
     ax.add_patch(Rectangle((x0, -LANE_WIDTH / 2), LANE_LENGTH, LANE_WIDTH, fill=False, ec=color, lw=lw, transform=tr))
     xt = s * (L - LANE_LENGTH)
@@ -60,7 +60,7 @@ def _court_end(ax, s, color, lw, tr):
     ax.add_patch(Arc((s * HOOP_X, 0), 2 * R_THREE, 2 * R_THREE, theta1=t1, theta2=t2, ec=color, lw=lw, transform=tr))
 
 
-def draw_court(ax, half=False, color=GRID, lw=1.3):
+def draw_court(ax, half=False, color=GRID, lw=1.3, hoop=INK2):
     """Full court, horizontal, in raw SkillCorner coordinates.
 
     half=True draws a vertical half court with the offensive hoop at the top;
@@ -71,7 +71,7 @@ def draw_court(ax, half=False, color=GRID, lw=1.3):
     ax.plot([0, 0], [-HALF_WIDTH, HALF_WIDTH], color=color, lw=lw, transform=tr)
     ax.add_patch(Circle((0, 0), R_CIRCLE, fill=False, ec=color, lw=lw, transform=tr))
     for s in ((-1,) if half else (-1, 1)):
-        _court_end(ax, s, color, lw, tr)
+        _court_end(ax, s, color, lw, tr, hoop)
     ax.set_aspect('equal'); ax.axis('off')
     if half:
         ax.set_xlim(-HALF_WIDTH - 0.6, HALF_WIDTH + 0.6); ax.set_ylim(-0.6, HALF_LENGTH + 0.6)
